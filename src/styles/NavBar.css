@@ -1,0 +1,66 @@
+.logo {
+  height: 30px;
+  pointer-events: none;
+}
+
+.hamburger-menu {
+  cursor: pointer;
+}
+
+.outer-nav-wrapper {
+  padding: 30px 0;
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+
+.nav-item {
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.mobile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.navbar-container {
+  height: 56px;
+}
+
+.language-toggle-outer {
+  padding: 6px 16px; 
+  border: 1px solid white; 
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 50px;
+
+}
+
+.lang-inner-circle {
+  width: 35px; 
+  height: 35px; 
+  background-color: #343c3e;
+  color: #fff;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 14px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  flex-shrink: 0;
+  transform: translateX(-8px);
+}
+.color-arabic {
+  color : #343c3e;
+  font-weight: bold;
+  font-size: 17px;
+}
